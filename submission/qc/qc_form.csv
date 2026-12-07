@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A2,g01-c1,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A3,g01-c1,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A4,g01-c1,,pass,,"video RGB tổng hợp, không ghi là NIR",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A5,g01-c1,,pass,,"asymmetric 140-147, partial_event 468-479 có review_reason + can_review",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A6,g01-c1,,pass,,đủ 7 cụm/50 ID/1 group mỗi mặt sau sửa,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A7,g01-c1,,pass,,"vị trí điểm kiểm bằng mắt trên CVAT; overlap c1-r2 NME=0.0046, 0/150 điểm lỗi",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A8,g01-c1,,pass,,"driver drv-g01, dữ liệu gói đề g01 (ảnh thật LaPa theo ATTRIBUTION)",TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B1,g01-c1,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B2,g01-c1,,pass,EVENT_DURATION-af1e991e14,"eyes_closed 18-33, 278-293 đúng 16 frame; yawn 331-359 = 29 frame -> event false",TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B3,g01-c1,,pass,,overlap c1-r2: 2/2 event khớp biên (start_err=end_err=0),TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B4,g01-c1,,pass,,compare c1 vs c1-r2: TP=2 FP=0 FN=0,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B5,g01-c1,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B6,g01-c1,,pass,EVENT_DURATION-af1e991e14,468-479 partial ở cuối clip: event true + partial_event (false_positive),TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B7,g01-c1,,pass,,"events.csv sinh từ exports/after, manifest 68483fe04394",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A6,g01-c1r,,pass,VISIBILITY_MIN-158a07e797;VISIBILITY_MIN-3b2676b20a,"đủ 7 cụm/50 ID/1 group mỗi mặt sau sửa; VISIBILITY_MIN là false_positive, có visibility_reason",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A7,g01-c1r,,pass,,vị trí điểm kiểm bằng mắt trên CVAT,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A8,g01-c1r,,pass,,"driver drv-g01, dữ liệu gói đề g01 (ảnh thật LaPa theo ATTRIBUTION)",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A1,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A2,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A3,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A4,g01-c2,,pass,,"video RGB tổng hợp, không ghi là NIR",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A5,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A6,g01-c2,,pass,,đủ 7 cụm/50 ID/1 group mỗi mặt sau sửa,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A7,g01-c2,,pass,,vị trí điểm kiểm bằng mắt trên CVAT,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A8,g01-c2,,pass,,"driver drv-g01, dữ liệu gói đề g01 (ảnh thật LaPa theo ATTRIBUTION)",TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B1,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B2,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B3,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B4,g01-c2,,pass,,"check after không báo flag; số event: c2=0, c3=1 (yawn 282-311)",TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B5,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B6,g01-c2,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B7,g01-c2,,pass,,"events.csv sinh từ exports/after, manifest 68483fe04394",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A6,g01-c2r,,pass,BAD_GROUP-03f1aa999b;MISSING_POINT_ID-0e27d2a95c;MISSING_POINT_ID-c95de01cd6;VISIBILITY_MIN-b4e10728cc;VISIBILITY_MIN-a27e2b58aa;VISIBILITY_MIN-8e45081fbe,"đủ 7 cụm/50 ID/1 group mỗi mặt sau sửa; BAD_GROUP/MISSING_POINT_ID lần 1 đã fixed; VISIBILITY_MIN là false_positive, có visibility_reason",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A7,g01-c2r,,pass,,vị trí điểm kiểm bằng mắt trên CVAT,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A8,g01-c2r,,pass,,"driver drv-g01, dữ liệu gói đề g01 (ảnh thật LaPa theo ATTRIBUTION)",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A1,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A2,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A3,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A4,g01-c3,,pass,,"video RGB tổng hợp, không ghi là NIR",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A5,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A6,g01-c3,,pass,BAD_GROUP-74f2862b7a;BAD_GROUP-aa3873cf39;BAD_GROUP-eabaa8982c;VISIBILITY_MIN-bac52473f4;VISIBILITY_MIN-d59c4836c1;VISIBILITY_MIN-e11b08682f;VISIBILITY_MIN-0949879208;VISIBILITY_MIN-4bd3a0aee0,"đủ 7 cụm/50 ID/1 group mỗi mặt sau sửa; BAD_GROUP/MISSING_POINT_ID lần 1 đã fixed; VISIBILITY_MIN là false_positive, có visibility_reason",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A7,g01-c3,,pass,,vị trí điểm kiểm bằng mắt trên CVAT,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A8,g01-c3,,pass,,"driver drv-g01, dữ liệu gói đề g01 (ảnh thật LaPa theo ATTRIBUTION)",TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B1,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B2,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B3,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B4,g01-c3,,pass,,"check after không báo flag; số event: c2=0, c3=1 (yawn 282-311)",TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B5,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B6,g01-c3,,pass,,reports/after: 0 blocker/error cho clip này,TV1,2026-12-07T23:25+07:00,68483fe04394
+B,B7,g01-c3,,pass,,"events.csv sinh từ exports/after, manifest 68483fe04394",TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A6,g01-c3r,,pass,BAD_GROUP-51b7fc0c1d,đủ 7 cụm/50 ID/1 group mỗi mặt sau sửa; BAD_GROUP/MISSING_POINT_ID lần 1 đã fixed,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A7,g01-c3r,,pass,,vị trí điểm kiểm bằng mắt trên CVAT,TV1,2026-12-07T23:25+07:00,68483fe04394
+A,A8,g01-c3r,,pass,,"driver drv-g01, dữ liệu gói đề g01 (ảnh thật LaPa theo ATTRIBUTION)",TV1,2026-12-07T23:25+07:00,68483fe04394
